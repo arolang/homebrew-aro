@@ -3,10 +3,10 @@ cask "solaro" do
   # (.github/workflows/build.yml, "Update Homebrew Cask"). Edit
   # there, not here — this file is overwritten on every release
   # that ships solaro-macos-arm64.dmg.
-  version "0.13.4"
-  sha256 "30ecef9a66bfc59f0f96db39480cfa112d866088ccab27184474899eaa7fb637"
+  version "0.14.0"
+  sha256 "e7a0b4077048da5b12fb53715422ae83dc760a534022b28a49a4eb10ea7fbc89"
 
-  url "https://github.com/arolang/aro/releases/download/0.13.4/solaro-macos-arm64.dmg"
+  url "https://github.com/arolang/aro/releases/download/0.14.0/solaro-macos-arm64.dmg"
   name "Solaro"
   desc "Canvas-first IDE for the ARO language"
   homepage "https://github.com/arolang/aro"
