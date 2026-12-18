@@ -1,9 +1,9 @@
 class Aro < Formula
   desc "ARO programming language - Natural language DSL for business logic"
   homepage "https://github.com/arolang/aro"
-  url "https://github.com/arolang/aro/releases/download/0.14.0/aro-macos-arm64.tar.gz"
-  sha256 "90fce4afc8d79bdefc6db5dca90f8e2f90e7be9a1d91659f55835da7aeab0ccb"
-  version "0.14.0"
+  url "https://github.com/arolang/aro/releases/download/0.14.1/aro-macos-arm64.tar.gz"
+  sha256 "9efbe8ad5d941ed9a5a08f5042edeab2fc3038f7a37835c5a05f5a18da45811b"
+  version "0.14.1"
   license "MIT"
 
   # Only support macOS for now (ARM64 binary)
